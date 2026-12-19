@@ -16,10 +16,10 @@
     *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,sans-serif}
     a{color:var(--teal)}a:hover{color:var(--deep)}.wrap{width:min(1100px,calc(100% - 40px));margin-inline:auto}
     header{background:var(--nav);color:#fff;padding:14px 0}.brand{font-weight:750;color:#fff;text-decoration:none;font-size:17px}
-    .hero{background:linear-gradient(120deg,#0f1a22,#1d3440);color:#fff;padding:48px 0 40px}
+    .hero{background:linear-gradient(120deg,#0f1a22,#1d3440);color:#fff;padding:52px 0 44px}
     h1{font-size:clamp(28px,4.5vw,42px);line-height:1.2;margin:0 0 14px;letter-spacing:-.03em}
-    .lede{font-size:17px;color:#d0e0e0;max-width:720px;margin:0 0 18px}
-    .updated{font-size:13px;color:#a8bdc0;margin:0}
+    .lede{font-size:17px;color:#d0e0e0;max-width:720px;margin:0 0 22px}
+    .updated{font-size:13px;color:#a8bdc0;margin:16px 0 0}
     .section{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;margin:22px 0;box-shadow:0 8px 28px rgba(17,31,42,.05)}
     h2{font-size:clamp(22px,2.6vw,28px);margin:0 0 14px;letter-spacing:-.02em}h3{font-size:19px;margin:26px 0 10px}
     p{margin:0 0 14px}ul,ol{padding-left:22px;margin:0 0 16px}li{margin:5px 0}
@@ -33,19 +33,23 @@
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
     .card{border:1px solid var(--line);background:#f8faf9;border-radius:10px;padding:16px}
     .card h3{margin:0 0 8px;font-size:17px}.card p{font-size:14px;color:var(--muted);margin:0}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 22px;min-height:46px;border-radius:10px;font-size:15px;font-weight:750;text-decoration:none;color:#fff;background:var(--teal);transition:.2s}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;min-height:48px;border-radius:10px;font-size:15px;font-weight:750;text-decoration:none;color:#fff;background:var(--teal);transition:.2s;gap:8px}
     .btn:hover{background:var(--deep);color:#fff;transform:translateY(-1px)}
     .btn-gold{background:var(--gold);color:#111}.btn-gold:hover{background:#b8921f;color:#111}
-    .btn-light{background:var(--soft);color:var(--deep);border:1px solid #b7d9d3}.btn-light:hover{background:#d2e9e3;color:var(--deep)}
-    .btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-    .rating-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;background:#0f1a22;color:#fff;border-radius:14px;padding:18px 22px;margin:24px 0;box-shadow:0 10px 28px rgba(17,31,42,.12)}
+    .btn-light{background:#fff;color:#123e36;border:1px solid #d0e0e0}.btn-light:hover{background:#f0f7f5;color:#123e36}
+    .btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+    .hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin:8px 0 6px}
+    .hero-btns .btn{background:#fff;color:#123e36;min-width:160px}
+    .hero-btns .btn:hover{background:#e8f5f1}
+    .hero-btns .btn-gold{background:var(--gold);color:#111}
+    .rating-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;background:#0f1a22;color:#fff;border-radius:14px;padding:18px 22px;margin:8px 0 0;box-shadow:0 10px 28px rgba(17,31,42,.12)}
     .rating-logo{width:56px;height:56px;border-radius:10px;background:#1a2a33;display:grid;place-items:center;font-weight:800;font-size:12px;letter-spacing:.02em;color:#b9e8d9}
     .toc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:20px 0}
     .toc ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px 16px}
     .toc a{text-decoration:none;color:#354c53;font-size:14px}.toc a:hover{color:var(--teal)}
     footer{background:var(--nav);color:#c5d6d7;padding:28px 0;font-size:14px;margin-top:40px}
     footer a{color:#b9e8d9}
-    @media(max-width:600px){.section{padding:20px 16px}h1{font-size:26px}.btn{width:100%}}
+    @media(max-width:600px){.section{padding:20px 16px}h1{font-size:26px}.btn,.hero-btns .btn{width:100%}}
   </style>
 </head>
 <body>
@@ -57,10 +61,18 @@
 </header>
 
 <main>
+  <!-- HERO with 2 buttons under the text -->
   <div class="hero">
     <div class="wrap">
       <h1>Best Crypto Casino New Zealand 2026: Sites, Rules &amp; Risks</h1>
       <p class="lede">A neutral guide to crypto casino sites available to New Zealand players. Covers what a crypto casino is, no-KYC claims, bonuses, games, payment mechanics and the current licensing transition.</p>
+
+      <!-- 2 buttons exactly under the text -->
+      <div class="hero-btns">
+        <a class="btn" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">Play Now</a>
+        <a class="btn btn-gold" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">Sign Up</a>
+      </div>
+
       <p class="updated">Last reviewed: December 2026 · Aotearoa New Zealand · 18+</p>
     </div>
   </div>
@@ -73,21 +85,20 @@
         <li><a href="#rating">Top rated crypto casino</a></li>
         <li><a href="#what-is">What is a crypto casino?</a></li>
         <li><a href="#nz-rules">Crypto casino NZ rules 2026</a></li>
-        <li><a href="#comparison">How to compare crypto casino sites</a></li>
-        <li><a href="#no-kyc">No KYC &amp; no verification claims</a></li>
+        <li><a href="#comparison">How to compare sites</a></li>
+        <li><a href="#no-kyc">No KYC &amp; no verification</a></li>
         <li><a href="#payments">Crypto payments in New Zealand</a></li>
-        <li><a href="#bonuses">Casino crypto bonus terms</a></li>
+        <li><a href="#bonuses">Casino crypto bonus</a></li>
         <li><a href="#games">Crypto casino games</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
     </nav>
 
-    <!-- RATING SECTION - exact style from rollxocasino.co.nz -->
+    <!-- FULL RATING like rollxocasino.co.nz -->
     <section id="rating" class="section">
       <h2>Top Rated Crypto Casino for New Zealand Players</h2>
-      <p>Below is a rating snapshot in the same format used by major review pages. Welcome package and score are taken from the public RollXO presentation for New Zealand players.</p>
+      <p>Rating and welcome package shown in the same format used on major review pages for New Zealand players.</p>
 
-      <!-- Exact rating bar style -->
       <div class="rating-bar">
         <div style="display:flex;align-items:center;gap:14px;">
           <div class="rating-logo">ROLLXO</div>
@@ -101,12 +112,6 @@
           <div style="font-size:17px;font-weight:750;">NZD 22,500 + 250 FS</div>
         </div>
         <a class="btn btn-gold" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">SIGN UP</a>
-      </div>
-
-      <!-- 2 buttons under the rating / SD -->
-      <div class="btn-row">
-        <a class="btn" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">Play Now</a>
-        <a class="btn btn-light" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">View Details</a>
       </div>
     </section>
 
@@ -130,10 +135,6 @@
           </tbody>
         </table>
       </div>
-
-      <div class="btn-row">
-        <a class="btn" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">View Details</a>
-      </div>
     </section>
 
     <!-- NZ Rules -->
@@ -146,11 +147,6 @@
         <li><strong>2027</strong> — Fully licensed market expected.</li>
       </ul>
       <div class="callout"><strong>Regulatory status comes first.</strong> A crypto payment does not itself create New Zealand authorisation.</div>
-
-      <div class="btn-row">
-        <a class="btn" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">Play Now</a>
-        <a class="btn btn-light" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">View Details</a>
-      </div>
     </section>
 
     <!-- Comparison -->
@@ -170,9 +166,6 @@
           </tbody>
         </table>
       </div>
-      <div class="btn-row">
-        <a class="btn" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">View Details</a>
-      </div>
     </section>
 
     <!-- No KYC -->
@@ -184,9 +177,6 @@
         <div class="card"><h3>Payment identity</h3><p>Exchange records can link a transfer to a person.</p></div>
         <div class="card"><h3>Withdrawal review</h3><p>Internal checks can delay or refuse a payout.</p></div>
         <div class="card"><h3>Public ledger</h3><p>On-chain entries may remain visible later.</p></div>
-      </div>
-      <div class="btn-row">
-        <a class="btn" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">Play Now</a>
       </div>
     </section>
 
@@ -206,10 +196,6 @@
           </tbody>
         </table>
       </div>
-      <div class="btn-row">
-        <a class="btn" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">View Details</a>
-        <a class="btn btn-light" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">Play Now</a>
-      </div>
     </section>
 
     <!-- Bonuses -->
@@ -217,18 +203,12 @@
       <h2>Casino Crypto Bonus: What the Terms Can Conceal</h2>
       <p>A <strong>casino crypto bonus</strong> is promotional credit. The advertised figure is rarely the same as withdrawable value. Check wagering, game contribution, expiry and max cash-out.</p>
       <div class="notice">A promotion is not evidence of legality or reduced risk of loss.</div>
-      <div class="btn-row">
-        <a class="btn" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">View Details</a>
-      </div>
     </section>
 
     <!-- Games -->
     <section id="games" class="section">
       <h2>Crypto Casino Games: Mechanics &amp; Fairness</h2>
       <p>The token used for settlement does not alter the probability model. RTP is a long-run theoretical ratio, not a personal guarantee. Provably fair systems verify certain technical properties; they do not guarantee consumer protection or lawful operation.</p>
-      <div class="btn-row">
-        <a class="btn" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">Play Now</a>
-      </div>
     </section>
 
     <!-- FAQ -->
@@ -242,11 +222,6 @@
       <p>No. Checks can still occur before withdrawal.</p>
       <h3>Are crypto casinos legal in New Zealand?</h3>
       <p>New Zealand is transitioning to a licensed market. Eligible operators with pending applications may continue under transitional arrangements.</p>
-
-      <div class="btn-row">
-        <a class="btn" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">View Details</a>
-        <a class="btn btn-light" href="https://oneninequickspin.com/VjMhP5?domain=alisa699.github.io&url=alisa699.github.io%2Fbest-cryptocasino%2F" target="_blank" rel="noopener noreferrer">Play Now</a>
-      </div>
     </section>
 
     <section class="section">
